@@ -1,0 +1,17 @@
+{
+  "dataset": "nnheui/llm-srbench",
+  "revision": "4f22d48100d94125d3af1e7bd40897fcc7f9597d",
+  "search": {
+    "models": ["gpt-6.1-terra", "gpt-6-luna"],
+    "effort": "high",
+    "rounds": 5,
+    "task_timeout": 900,
+    "output_limit": 8000,
+    "budget": 200000
+  },
+  "judge": {
+    "model": "gpt-6.2-sol",
+    "effort": "medium",
+    "output_limit": 2048
+  }
+}

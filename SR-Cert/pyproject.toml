@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sr-cert"
+version = "5.7.1"
+description = "Language-guided proposal and data-grounded verification for equation discovery"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.11", "sympy>=1.12"]
+
+[project.optional-dependencies]
+benchmark = ["h5py>=3.9", "pyarrow>=14"]
+online = ["requests>=2.31", "tiktoken>=0.7"]
+test = ["pytest>=8", "requests>=2.31"]
+
+[tool.setuptools]
+packages = ["sr_cert"]

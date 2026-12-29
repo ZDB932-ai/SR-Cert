@@ -1,0 +1,241 @@
+task,assumptions
+BPG0,"Strictly positive real variables: t, P."
+BPG1,"Strictly positive real variables: t, P."
+BPG10,"Strictly positive real variables: t, P."
+BPG11,"Strictly positive real variables: t, P."
+BPG12,"Strictly positive real variables: t, P."
+BPG13,"Strictly positive real variables: t, P."
+BPG14,"Strictly positive real variables: t, P."
+BPG15,"Strictly positive real variables: t, P."
+BPG16,"Strictly positive real variables: t, P."
+BPG17,"Strictly positive real variables: t, P."
+BPG18,"Strictly positive real variables: t, P."
+BPG19,"Strictly positive real variables: t, P."
+BPG2,"Strictly positive real variables: t, P."
+BPG20,"Strictly positive real variables: t, P."
+BPG21,"Strictly positive real variables: t, P."
+BPG22,"Strictly positive real variables: t, P."
+BPG23,"Strictly positive real variables: t, P."
+BPG3,Strictly positive real variables: t. Real variables with no additional sign assumption: P.
+BPG4,"Strictly positive real variables: t, P."
+BPG5,"Strictly positive real variables: t, P."
+BPG6,"Strictly positive real variables: t, P."
+BPG7,"Strictly positive real variables: t, P."
+BPG8,"Strictly positive real variables: t, P."
+BPG9,"Strictly positive real variables: t, P."
+CRK0,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK1,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK10,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK11,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK12,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK13,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK14,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK15,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK16,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK17,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK18,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK19,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK2,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK20,"Strictly positive real variables: t, A."
+CRK21,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK22,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK23,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK24,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK25,"Strictly positive real variables: t, A."
+CRK26,"Strictly positive real variables: t, A."
+CRK27,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK28,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK29,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK3,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK30,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK31,"Strictly positive real variables: t, A."
+CRK32,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK33,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK34,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK35,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK4,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK5,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK6,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK7,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+CRK8,Strictly positive real variables: t. Real variables with no additional sign assumption: A.
+CRK9,Strictly positive real variables: A. Real variables with no additional sign assumption: t.
+I.10.7_1_0,"Strictly positive real variables: m, m_0, c."
+I.11.19_0_0,"Strictly positive real variables: A, x2, x3, y1, y2, y3."
+I.11.19_1_0,"Strictly positive real variables: A, x1, x3, y1, y2, y3."
+I.11.19_2_0,"Strictly positive real variables: A, x1, x2, y1, y2, y3."
+I.11.19_3_0,"Strictly positive real variables: A, x1, x2, x3, y2, y3."
+I.11.19_4_0,"Strictly positive real variables: A, x1, x2, x3, y1, y3."
+I.11.19_5_0,"Strictly positive real variables: A, x1, x2, x3, y1, y2."
+I.12.2_3_0,"Strictly positive real variables: F, q1, q2, epsilon."
+I.12.4_2_0,"Strictly positive real variables: Ef, q1, epsilon."
+I.13.12_3_0,"Strictly positive real variables: m1, m2, r1, G. Real variables with no additional sign assumption: U."
+I.15.1_1_0,"Strictly positive real variables: p, m_0, c."
+I.15.3t_0_0,"Strictly positive real variables: t1, c, u, t."
+I.24.6_0_0,"Strictly positive real variables: E_n, omega, omega_0, x."
+I.24.6_1_1,"Strictly positive real variables: E_n, m, omega_0, x."
+I.24.6_2_1,"Strictly positive real variables: E_n, m, omega, x."
+I.24.6_3_1,"Strictly positive real variables: E_n, m, omega, omega_0."
+I.27.6_2_0,"Strictly positive real variables: foc, d1, d2."
+I.29.16_0_0,"Strictly positive real variables: x, x2, theta1, theta2."
+I.29.16_1_0,"Strictly positive real variables: x, x1, theta1, theta2."
+I.30.3_0_0,"Strictly positive real variables: Int, theta, n."
+I.32.17_2_0,"Strictly positive real variables: Pwr, epsilon, c, r, omega, omega_0."
+I.32.17_3_0,"Strictly positive real variables: Pwr, epsilon, c, Ef, omega, omega_0."
+I.32.17_4_3,"Strictly positive real variables: Pwr, epsilon, c, Ef, r, omega_0."
+I.32.17_5_3,"Strictly positive real variables: Pwr, epsilon, c, Ef, r, omega."
+I.32.5_0_1,"Strictly positive real variables: Pwr, a, epsilon, c."
+I.32.5_1_1,"Strictly positive real variables: Pwr, q, epsilon, c."
+I.34.14_2_0,"Strictly positive real variables: omega, c, v."
+I.34.1_2_0,"Strictly positive real variables: omega, c, v."
+I.37.4_0_1,"Strictly positive real variables: Int, I2, delta."
+I.37.4_1_1,"Strictly positive real variables: Int, I1, delta."
+I.40.1_4_0,"Strictly positive real variables: n, n_0, m, x, T, kb."
+I.43.43_0_0,"Strictly positive real variables: kappa, kb, A, v."
+I.43.43_3_0,"Strictly positive real variables: kappa, gamma, kb, A."
+I.44.4_2_0,"Strictly positive real variables: n, kb, V1, V2. Real variables with no additional sign assumption: E_n."
+I.44.4_4_0,"Strictly positive real variables: n, kb, T, V1. Real variables with no additional sign assumption: E_n."
+I.48.2_1_0,"Strictly positive real variables: E_n, m, c."
+I.50.26_0_0,"Strictly positive real variables: omega, t, alpha. Real variables with no additional sign assumption: x."
+I.50.26_3_0,"Strictly positive real variables: x1, omega, t. Real variables with no additional sign assumption: x."
+II.11.17_0_0,"Strictly positive real variables: kb, T, theta, p_d, Ef. Real variables with no additional sign assumption: n."
+II.11.17_2_0,"Strictly positive real variables: n_0, kb, theta, p_d, Ef. Real variables with no additional sign assumption: n."
+II.11.17_4_0,"Strictly positive real variables: n_0, kb, T, theta, Ef. Real variables with no additional sign assumption: n."
+II.11.17_5_0,"Strictly positive real variables: n_0, kb, T, theta, p_d. Real variables with no additional sign assumption: n."
+II.11.20_1_1,"Strictly positive real variables: Pol, n_rho, Ef, kb, T."
+II.11.27_0_0,"Strictly positive real variables: Pol, alpha, epsilon, Ef."
+II.11.27_1_0,"Strictly positive real variables: Pol, n, epsilon, Ef."
+II.11.27_3_0,"Strictly positive real variables: Pol, n, alpha, epsilon."
+II.11.28_0_0,"Strictly positive real variables: theta, alpha."
+II.11.3_0_0,"Strictly positive real variables: x, Ef, m, omega_0, omega."
+II.11.3_2_0,"Strictly positive real variables: x, q, Ef, omega_0, omega."
+II.11.3_3_1,"Strictly positive real variables: x, q, Ef, m, omega."
+II.11.3_4_1,"Strictly positive real variables: x, q, Ef, m, omega_0."
+II.13.23_1_0,"Strictly positive real variables: rho_c, rho_c_0, c."
+II.13.34_1_0,"Strictly positive real variables: j, rho_c_0, c."
+II.15.4_1_0,"Strictly positive real variables: mom, theta. Real variables with no additional sign assumption: E_n."
+II.15.5_0_0,"Strictly positive real variables: Ef, theta. Real variables with no additional sign assumption: E_n."
+II.15.5_1_0,"Strictly positive real variables: p_d, theta. Real variables with no additional sign assumption: E_n."
+II.21.32_2_0,"Strictly positive real variables: Volt, q, epsilon, v, c."
+II.21.32_3_0,"Strictly positive real variables: Volt, q, epsilon, r, c."
+II.24.17_0_1,"Strictly positive real variables: k, c, d."
+II.24.17_1_1,"Strictly positive real variables: k, omega, d."
+II.24.17_2_1,"Strictly positive real variables: k, omega, c."
+II.27.16_2_0,"Strictly positive real variables: flux, epsilon, c."
+II.27.18_1_0,"Strictly positive real variables: E_den, epsilon."
+II.3.24_1_0,"Strictly positive real variables: flux, Pwr."
+II.34.29a_2_0,"Strictly positive real variables: mom, q, h."
+II.34.29b_0_0,"Strictly positive real variables: E_n, h, Jz, mom, B."
+II.34.29b_2_0,"Strictly positive real variables: E_n, g_, h, mom, B."
+II.34.29b_3_0,"Strictly positive real variables: E_n, g_, h, Jz, B."
+II.34.29b_4_0,"Strictly positive real variables: E_n, g_, h, Jz, mom."
+II.34.2_1_0,"Strictly positive real variables: mom, q, r."
+II.35.18_0_0,"Strictly positive real variables: n, kb, T, mom, B."
+II.35.18_2_1,"Strictly positive real variables: n, n_0, kb, mom, B."
+II.35.18_3_1,"Strictly positive real variables: n, n_0, kb, T, B."
+II.35.18_4_1,"Strictly positive real variables: n, n_0, kb, T, mom."
+II.35.21_2_1,"Strictly positive real variables: M, n_rho, mom, kb, T."
+II.36.38_0_0,"Strictly positive real variables: f, H, kb, T, alpha, epsilon, c, M."
+II.36.38_1_0,"Strictly positive real variables: f, mom, kb, T, alpha, epsilon, c, M."
+II.36.38_3_0,"Strictly positive real variables: f, mom, H, kb, alpha, epsilon, c, M."
+II.36.38_4_0,"Strictly positive real variables: f, mom, H, kb, T, epsilon, c, M."
+II.36.38_5_0,"Strictly positive real variables: f, mom, H, kb, T, alpha, c, M."
+II.36.38_7_0,"Strictly positive real variables: f, mom, H, kb, T, alpha, epsilon, c."
+II.37.1_0_0,"Strictly positive real variables: E_n, B, chi."
+II.37.1_1_0,"Strictly positive real variables: E_n, mom, chi."
+II.37.1_2_0,"Strictly positive real variables: E_n, mom, B."
+II.6.15a_1_0,"Strictly positive real variables: Ef, epsilon, r, x, y, z."
+II.6.15a_2_0,"Strictly positive real variables: Ef, epsilon, p_d, x, y, z."
+II.6.15a_3_1,"Strictly positive real variables: Ef, epsilon, p_d, r, y, z."
+II.6.15a_4_1,"Strictly positive real variables: Ef, epsilon, p_d, r, x, z."
+II.6.15a_5_0,"Strictly positive real variables: Ef, epsilon, p_d, r, x, y."
+II.6.15b_1_0,"Strictly positive real variables: epsilon, theta, r. Real variables with no additional sign assumption: Ef."
+II.6.15b_3_0,"Strictly positive real variables: epsilon, p_d, theta. Real variables with no additional sign assumption: Ef."
+II.8.31_1_0,"Strictly positive real variables: E_den, epsilon."
+III.10.19_1_1,"Strictly positive real variables: E_n, mom, By, Bz."
+III.10.19_2_1,"Strictly positive real variables: E_n, mom, Bx, Bz."
+III.10.19_3_1,"Strictly positive real variables: E_n, mom, Bx, By."
+III.12.43_0_0,"Strictly positive real variables: L, h."
+III.13.18_0_0,"Strictly positive real variables: v, d, k, h."
+III.13.18_1_1,"Strictly positive real variables: v, E_n, k, h."
+III.15.12_0_0,"Strictly positive real variables: E_n, k, d."
+III.15.14_1_0,"Strictly positive real variables: m, h, d."
+III.15.27_1_0,"Strictly positive real variables: k, alpha, d."
+III.15.27_2_0,"Strictly positive real variables: k, alpha, n."
+III.17.37_0_0,"Strictly positive real variables: alpha, theta. Real variables with no additional sign assumption: f."
+III.17.37_1_0,"Strictly positive real variables: beta, theta. Real variables with no additional sign assumption: f."
+III.19.51_1_0,"Strictly positive real variables: m, h, n, epsilon. Real variables with no additional sign assumption: E_n."
+III.19.51_3_0,"Strictly positive real variables: m, q, h, epsilon. Real variables with no additional sign assumption: E_n."
+III.21.20_2_0,"Strictly positive real variables: rho_c_0, q, m. Real variables with no additional sign assumption: j."
+III.21.20_3_0,"Strictly positive real variables: rho_c_0, q, A_vec. Real variables with no additional sign assumption: j."
+III.4.33_3_0,"Strictly positive real variables: E_n, h, omega, kb."
+III.9.52_0_0,"Strictly positive real variables: prob, Ef, t, h, omega, omega_0."
+III.9.52_1_0,"Strictly positive real variables: prob, p_d, t, h, omega, omega_0."
+MatSci0,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci1,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci10,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci11,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci12,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci13,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci14,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci16,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci18,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci19,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci2,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci20,"Strictly positive real variables: epsilon, T."
+MatSci21,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci22,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci23,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci24,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci25,"Strictly positive real variables: epsilon, T."
+MatSci28,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci3,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci4,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci5,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci6,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci7,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+MatSci8,"Strictly positive real variables: epsilon, T."
+MatSci9,Strictly positive real variables: T. Real variables with no additional sign assumption: epsilon.
+PO0,"Real variables with no additional sign assumption: x, t, v."
+PO1,"Real variables with no additional sign assumption: x, t."
+PO10,"Real variables with no additional sign assumption: x, t."
+PO11,"Real variables with no additional sign assumption: x, t, v."
+PO12,"Real variables with no additional sign assumption: x, t, v."
+PO13,"Real variables with no additional sign assumption: x, t, v."
+PO14,"Real variables with no additional sign assumption: x, t, v."
+PO15,"Real variables with no additional sign assumption: x, t, v."
+PO16,"Real variables with no additional sign assumption: x, t, v."
+PO17,"Real variables with no additional sign assumption: x, t, v."
+PO18,"Real variables with no additional sign assumption: x, t, v."
+PO19,"Real variables with no additional sign assumption: x, t, v."
+PO2,"Real variables with no additional sign assumption: x, t, v."
+PO20,"Strictly positive real variables: t. Real variables with no additional sign assumption: x, v."
+PO21,"Strictly positive real variables: x. Real variables with no additional sign assumption: t, v."
+PO22,"Strictly positive real variables: x. Real variables with no additional sign assumption: t, v."
+PO23,"Real variables with no additional sign assumption: x, t, v."
+PO24,"Real variables with no additional sign assumption: t, v."
+PO25,Strictly positive real variables: t. Real variables with no additional sign assumption: v.
+PO26,"Strictly positive real variables: t. Real variables with no additional sign assumption: x, v."
+PO27,"Strictly positive real variables: x. Real variables with no additional sign assumption: t, v."
+PO28,"Real variables with no additional sign assumption: x, t, v."
+PO29,"Real variables with no additional sign assumption: x, t, v."
+PO3,"Real variables with no additional sign assumption: t, v."
+PO30,"Real variables with no additional sign assumption: x, t, v."
+PO31,"Strictly positive real variables: t. Real variables with no additional sign assumption: x, v."
+PO32,"Real variables with no additional sign assumption: x, t, v."
+PO33,"Real variables with no additional sign assumption: x, t, v."
+PO34,"Real variables with no additional sign assumption: x, t, v."
+PO35,"Real variables with no additional sign assumption: x, t, v."
+PO36,"Strictly positive real variables: x. Real variables with no additional sign assumption: t, v."
+PO37,"Real variables with no additional sign assumption: x, t, v."
+PO38,"Real variables with no additional sign assumption: x, t, v."
+PO39,"Strictly positive real variables: x, t. Real variables with no additional sign assumption: v."
+PO4,"Real variables with no additional sign assumption: x, t, v."
+PO40,"Real variables with no additional sign assumption: x, t, v."
+PO41,"Real variables with no additional sign assumption: x, t, v."
+PO42,"Strictly positive real variables: x. Real variables with no additional sign assumption: t, v."
+PO43,"Real variables with no additional sign assumption: x, t, v."
+PO5,"Real variables with no additional sign assumption: x, t, v."
+PO6,"Real variables with no additional sign assumption: x, t, v."
+PO7,"Real variables with no additional sign assumption: x, t, v."
+PO8,"Strictly positive real variables: t. Real variables with no additional sign assumption: x, v."
+PO9,"Real variables with no additional sign assumption: x, t, v."

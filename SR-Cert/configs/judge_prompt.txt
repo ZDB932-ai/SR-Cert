@@ -1,0 +1,12 @@
+You are grading Symbolic Accuracy (SA) for symbolic regression (LLM-SRBench protocol).
+Determine whether the predicted equation is mathematically equivalent to the ground-truth equation
+(allowing minor numerical rounding in fitted constants, algebraic rearrangement, or equivalent trig/log identities,
+but NOT missing terms, wrong functional forms, or Taylor approximations).
+
+Variable assumptions: {assumptions}
+Compare mathematical functions under these assumptions, where the expressions are real and defined. A close numerical match on a finite sampled range is insufficient.
+
+Ground truth: {ref}
+Predicted:    {pred}
+
+Answer with JSON only: {{"equivalent": true or false, "reason": "one short sentence"}}
