@@ -12,6 +12,10 @@
 
 **SR-Cert is a symbolic regression solver that can abstain.** It searches for an equation and reports separately whether the observations support it.
 
+<p align="center">
+  <a href="assets/overview.png"><img src="assets/overview.png" width="680" alt="Overview: a lower average error favors 3 sin(x) + 0.9x, but SR-Cert fits the proposed terms and accepts 3 sin(x) + x."></a>
+</p>
+
 On LLM-SRBench, **221 of the 232 equations SR-Cert accepted were correct** (95.3% precision). Ranking the same predictions by validation error [selected 192 correct equations](#results) at the same coverage.
 
 ## Quick start
@@ -109,6 +113,10 @@ By default, search uses a local term library. For language-guided proposals, see
 ## Verification
 
 A [language model](sr_cert/propose.py) can suggest terms. The [numerical solver](sr_cert/assemble.py) fits their coefficients. Three checks determine whether SR-Cert accepts the result.
+
+<p align="center">
+  <a href="assets/framework.png"><img src="assets/framework.png" width="100%" alt="Framework: search uses 80% of the rows. R-cert checks pointwise errors and agreement between candidates, then tests one locked equation on the remaining 20%."></a>
+</p>
 
 1. **Does every checked row fit?** [R-cert](sr_cert/certify.py) compares each error with its own tolerance. A low average cannot hide one incompatible observation.
 2. **Do the surviving fits agree?** After pruning redundant terms, SR-Cert compares predictions on [new inputs](sr_cert/probes.py) inside and beyond the observed ranges. If surviving functions disagree, SR-Cert abstains.
