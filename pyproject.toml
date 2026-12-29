@@ -6,8 +6,12 @@ build-backend = "setuptools.build_meta"
 name = "sr-cert"
 version = "5.7.1"
 description = "Language-guided proposal and data-grounded verification for equation discovery"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.11", "sympy>=1.12"]
+
+[project.urls]
+Repository = "https://github.com/ZDB932-ai/SR-Cert"
 
 [project.optional-dependencies]
 benchmark = ["h5py>=3.9", "pyarrow>=14"]

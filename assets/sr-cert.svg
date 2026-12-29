@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-labelledby="title desc">
+  <title id="title">SR-Cert · Symbolic regression</title>
+  <desc id="desc">Several proposed curves on the left converge to a single fit tested against pointwise tolerances on the right.</desc>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0.3">
+      <stop stop-color="#283449"/>
+      <stop offset="0.46" stop-color="#112539"/>
+      <stop offset="1" stop-color="#103a43"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white"/>
+      <stop offset="0.25" stop-color="white"/>
+      <stop offset="0.39"/>
+      <stop offset="0.61"/>
+      <stop offset="0.75" stop-color="white"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c2dbf6" stroke-opacity=".17"/>
+    </pattern>
+    <mask id="edges"><rect width="1200" height="184" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="184" rx="22"/></clipPath>
+    <g id="sample" stroke="#8ae5cf" stroke-width="2.3">
+      <path d="M0 -15V15M-6 -15H6M-6 15H6"/>
+      <circle r="5" fill="#f7fffb" stroke="#115b60"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="184" fill="url(#ink)"/>
+    <g mask="url(#edges)">
+      <rect width="1200" height="184" fill="url(#grid)"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M-5 66C82 220 146 -40 251 81S390 106 490 24" stroke="#ffba82" stroke-width="2.2" stroke-dasharray="8 9" opacity=".75"/>
+        <path d="M-5 148C75 142 102 36 185 57S274 170 364 84S439 107 500 132" stroke="#f58164" stroke-width="2.4" opacity=".8"/>
+        <path d="M-12 126C80 183 127 -12 231 71S356 185 479 17" stroke="#ffca91" stroke-width="4.5"/>
+        <path d="M-9 32C98 54 121 120 216 79S362 70 458 203" stroke="#88b5e1" stroke-width="2" stroke-dasharray="2 8" opacity=".7"/>
+        <path d="M714 138C819 105 821 22 907 77S994 188 1116 73Q1160 29 1218 43" stroke="#74e8cd" stroke-width="28" opacity=".11"/>
+        <path d="M714 138C819 105 821 22 907 77S994 188 1116 73Q1160 29 1218 43" stroke="#72e4c8" stroke-width="4.5"/>
+      </g>
+      <g fill="#fff8ef" stroke="#c77541" stroke-width="2.5">
+        <circle cx="38" cy="134" r="5.5"/><circle cx="86" cy="92" r="5.5"/>
+        <circle cx="132" cy="56" r="5.5"/><circle cx="188" cy="45" r="5.5"/>
+        <circle cx="241" cy="83" r="5.5"/><circle cx="278" cy="108" r="5.5"/>
+        <circle cx="339" cy="127" r="5.5"/><circle cx="391" cy="112" r="5.5"/>
+      </g>
+      <use href="#sample" x="802" y="84"/><use href="#sample" x="855" y="61"/>
+      <use href="#sample" x="907" y="75"/><use href="#sample" x="958" y="113"/>
+      <use href="#sample" x="1007" y="132"/><use href="#sample" x="1066" y="112"/>
+      <use href="#sample" x="1116" y="73"/><use href="#sample" x="1170" y="43"/>
+    </g>
+    <g text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif">
+      <text x="600" y="108" fill="#f8fbff" font-size="96" font-weight="700" letter-spacing="-3">SR<tspan fill="#ffbe84">-</tspan><tspan fill="#82e4cd">Cert</tspan></text>
+      <text x="602" y="147" font-size="16" font-weight="600" letter-spacing="4.4" fill="#ccdee8">SYMBOLIC REGRESSION</text>
+    </g>
+  </g>
+</svg>
