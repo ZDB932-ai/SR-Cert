@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="270" viewBox="0 0 1060 270" role="img" aria-labelledby="title description">
+  <title id="title">Which equations did each rule accept?</title>
+  <desc id="description">Each row represents 232 acceptances from the same 480 runs. Validation NMSE: 192 correct, 40 wrong. Worst pointwise ratio: 208 correct, 24 wrong. SR-Cert: 221 correct, 11 wrong.</desc>
+  <defs>
+    <pattern id="correct" patternUnits="userSpaceOnUse" width="10" height="10">
+      <rect x="1" y="1" width="8" height="8" rx="1.6" fill="#60beae"/>
+    </pattern>
+    <pattern id="wrong" patternUnits="userSpaceOnUse" width="10" height="10">
+      <rect x="1" y="1" width="8" height="8" rx="1.6" fill="#ffb475"/>
+    </pattern>
+  </defs>
+  <rect width="1060" height="270" rx="22" fill="#101f35"/>
+  <rect x="12" y="185" width="1036" height="72" rx="14" fill="#173941"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <g font-weight="600" font-size="20" fill="#bacde3">
+      <text x="34" y="40">Selection rule</text>
+      <text x="250" y="40">232 acceptances</text>
+      <text x="900" y="40" text-anchor="middle" fill="#87ecd2">Correct</text>
+      <text x="995" y="40" text-anchor="middle" fill="#ffc28e">Wrong</text>
+    </g>
+    <path d="M34 56H1026" stroke="#365065"/>
+    <g font-size="24" fill="#e6effa">
+      <text x="34" y="99">Validation NMSE</text>
+      <text x="34" y="164">Worst ratio</text>
+      <text x="34" y="229" font-weight="700" fill="#8cf8d6">SR-Cert</text>
+    </g>
+    <g transform="translate(250 71)">
+      <rect width="480" height="40" fill="url(#correct)"/>
+      <rect x="480" width="100" height="40" fill="url(#wrong)"/>
+    </g>
+    <g transform="translate(250 136)">
+      <rect width="520" height="40" fill="url(#correct)"/>
+      <rect x="520" width="60" height="40" fill="url(#wrong)"/>
+    </g>
+    <g transform="translate(250 201)">
+      <path d="M0 0H560V10H550V40H0Z" fill="url(#correct)"/>
+      <path d="M560 0H580V40H550V10H560Z" fill="url(#wrong)"/>
+    </g>
+    <g text-anchor="middle" font-size="32" font-weight="700" fill="#90eed7">
+      <text x="900" y="102">192</text><text x="900" y="167">208</text><text x="900" y="232">221</text>
+      <g fill="#ffc28e">
+        <text x="995" y="102">40</text><text x="995" y="167">24</text><text x="995" y="232">11</text>
+      </g>
+    </g>
+  </g>
+</svg>

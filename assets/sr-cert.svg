@@ -1,56 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="1200" height="184" role="img" aria-labelledby="title desc">
-  <title id="title">SR-Cert · Symbolic regression</title>
-  <desc id="desc">Several proposed curves on the left converge to a single fit tested against pointwise tolerances on the right.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 290" width="1060" height="290" role="img" aria-labelledby="title description">
+  <title id="title">SR-Cert · LLMs propose. Data decide.</title>
+  <desc id="description">Detail of the offline demo near x = 1.096. The fitted curve stays fixed. Moving one held-out observation from 2.788 to 3.788 changes the decision from accept to abstain.</desc>
   <defs>
-    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0.3">
-      <stop stop-color="#283449"/>
-      <stop offset="0.46" stop-color="#112539"/>
-      <stop offset="1" stop-color="#103a43"/>
+    <linearGradient id="paper" x2="1" y2=".35">
+      <stop stop-color="#0c142c"/>
+      <stop offset=".54" stop-color="#112941"/>
+      <stop offset="1" stop-color="#083f44"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#57ebc4" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#57ebc4" stop-opacity=".16"/>
     </linearGradient>
     <linearGradient id="fade">
-      <stop stop-color="white"/>
-      <stop offset="0.25" stop-color="white"/>
-      <stop offset="0.39"/>
-      <stop offset="0.61"/>
-      <stop offset="0.75" stop-color="white"/>
-      <stop offset="1" stop-color="white"/>
+      <stop offset=".28" stop-color="black"/>
+      <stop offset=".65" stop-color="white"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#c2dbf6" stroke-opacity=".17"/>
+    <mask id="right"><rect width="1060" height="290" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="45" height="50" x="20" y="37" patternUnits="userSpaceOnUse">
+      <path d="M0 50V0H45" fill="none" stroke="#a2e5e1" stroke-opacity=".18"/>
+      <circle r="1.7" fill="#a2e5e1" opacity=".28"/>
     </pattern>
-    <mask id="edges"><rect width="1200" height="184" fill="url(#fade)"/></mask>
-    <clipPath id="frame"><rect width="1200" height="184" rx="22"/></clipPath>
-    <g id="sample" stroke="#8ae5cf" stroke-width="2.3">
-      <path d="M0 -15V15M-6 -15H6M-6 15H6"/>
-      <circle r="5" fill="#f7fffb" stroke="#115b60"/>
-    </g>
+    <clipPath id="frame"><rect width="1060" height="290" rx="23"/></clipPath>
+    <path id="fit" d="M470 -30.36C485 19.05 500 57 515 87S545 139.05 560 156.04S590 184.95 605 194.04S635 209.40 650 214.44S680 223.29 695 226.84S725 233.67 740 237S770 243.72 785 246.84S815 252.81 830 254.44S860 256.47 875 254.04S905 246.36 920 236.04S950 210.33 965 187S995 132.39 1010 89.64S1040 -7.32 1055 -77.16"/>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .reading { animation: shift 6s ease-in-out 2; }
+        .clean { animation: clean 6s ease-in-out 2; }
+        .changed { animation: changed 6s ease-in-out 2; }
+      }
+      @keyframes shift {
+        0%, 30%, 93%, 100% { transform: translateY(0); fill: #77f4cd; }
+        43%, 80% { transform: translateY(-50px); fill: #ffb875; }
+      }
+      @keyframes clean { 0%, 30%, 93%, 100% { opacity: 1; } 43%, 80% { opacity: .7; } }
+      @keyframes changed { 0%, 30%, 93% { opacity: .7; } 43%, 80%, 100% { opacity: 1; } }
+    </style>
   </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="184" fill="url(#ink)"/>
-    <g mask="url(#edges)">
-      <rect width="1200" height="184" fill="url(#grid)"/>
-      <g fill="none" stroke-linecap="round">
-        <path d="M-5 66C82 220 146 -40 251 81S390 106 490 24" stroke="#ffba82" stroke-width="2.2" stroke-dasharray="8 9" opacity=".75"/>
-        <path d="M-5 148C75 142 102 36 185 57S274 170 364 84S439 107 500 132" stroke="#f58164" stroke-width="2.4" opacity=".8"/>
-        <path d="M-12 126C80 183 127 -12 231 71S356 185 479 17" stroke="#ffca91" stroke-width="4.5"/>
-        <path d="M-9 32C98 54 121 120 216 79S362 70 458 203" stroke="#88b5e1" stroke-width="2" stroke-dasharray="2 8" opacity=".7"/>
-        <path d="M714 138C819 105 821 22 907 77S994 188 1116 73Q1160 29 1218 43" stroke="#74e8cd" stroke-width="28" opacity=".11"/>
-        <path d="M714 138C819 105 821 22 907 77S994 188 1116 73Q1160 29 1218 43" stroke="#72e4c8" stroke-width="4.5"/>
-      </g>
-      <g fill="#fff8ef" stroke="#c77541" stroke-width="2.5">
-        <circle cx="38" cy="134" r="5.5"/><circle cx="86" cy="92" r="5.5"/>
-        <circle cx="132" cy="56" r="5.5"/><circle cx="188" cy="45" r="5.5"/>
-        <circle cx="241" cy="83" r="5.5"/><circle cx="278" cy="108" r="5.5"/>
-        <circle cx="339" cy="127" r="5.5"/><circle cx="391" cy="112" r="5.5"/>
-      </g>
-      <use href="#sample" x="802" y="84"/><use href="#sample" x="855" y="61"/>
-      <use href="#sample" x="907" y="75"/><use href="#sample" x="958" y="113"/>
-      <use href="#sample" x="1007" y="132"/><use href="#sample" x="1066" y="112"/>
-      <use href="#sample" x="1116" y="73"/><use href="#sample" x="1170" y="43"/>
+  <g clip-path="url(#frame)" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="1060" height="290" fill="url(#paper)"/>
+    <rect width="1060" height="290" fill="url(#grid)" mask="url(#right)"/>
+    <g transform="translate(49 0)">
+      <path d="M1 60 10 51 20 63 37 43" stroke="#83efd3" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <circle cx="37" cy="43" r="4.5" fill="#ffbb78"/>
+      <text x="55" y="61" font-size="18" font-weight="600" letter-spacing="3.1" fill="#cde1ef">SYMBOLIC REGRESSION</text>
+      <text x="-4" y="179" font-size="114" font-weight="750" letter-spacing="-5" fill="#f6fbff">SR<tspan fill="#ffbb78">-</tspan><tspan fill="#83efd3">Cert</tspan></text>
+      <text y="238" font-size="31" font-weight="500" letter-spacing="-.6" fill="#f6fbff">LLMs propose. <tspan fill="#83efd3">Data decide.</tspan></text>
     </g>
-    <g text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif">
-      <text x="600" y="108" fill="#f8fbff" font-size="96" font-weight="700" letter-spacing="-3">SR<tspan fill="#ffbe84">-</tspan><tspan fill="#82e4cd">Cert</tspan></text>
-      <text x="602" y="147" font-size="16" font-weight="600" letter-spacing="4.4" fill="#ccdee8">SYMBOLIC REGRESSION</text>
+    <g fill="none" stroke="#6ce7c8">
+      <use href="#fit" stroke-width="21" opacity=".08"/>
+      <use href="#fit" stroke-width="4"/>
+    </g>
+    <g fill="#0c373f" stroke="#a1f9df" stroke-width="2.6">
+      <circle cx="494.2" cy="40" r="5"/><circle cx="529.3" cy="113.2" r="5"/>
+      <circle cx="554.2" cy="149.3" r="5"/><circle cx="583.2" cy="178.6" r="5"/>
+      <circle cx="623.4" cy="203.9" r="5"/><circle cx="655.7" cy="216.3" r="5"/>
+      <circle cx="691.5" cy="226" r="5"/><circle cx="734.6" cy="235.8" r="5"/>
+      <circle cx="798.7" cy="249.6" r="5"/><circle cx="854.6" cy="255.7" r="5"/>
+      <circle cx="885.7" cy="251.8" r="5"/><circle cx="916.7" cy="238.2" r="5"/>
+      <circle cx="935.2" cy="223.7" r="5"/><circle cx="960.3" cy="194.1" r="5"/>
+      <circle cx="1014.3" cy="77.1" r="5"/><circle cx="1030.5" cy="23.7" r="5"/>
+    </g>
+    <text x="769" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#e6f2fc">y = 2x⁴ − x + 1</text>
+    <g transform="translate(986.56 147.59)" font-size="22" font-weight="700">
+      <path d="M0 -50V0" stroke="#eaf8ff" stroke-dasharray="3 4" stroke-width="2"/>
+      <g class="changed" transform="translate(0 -50)" fill="#ffbc80">
+        <path d="M-90 0H0" stroke="#ffbc80" stroke-width="2" stroke-dasharray="4 5"/>
+        <circle r="7" stroke="#122d3c" stroke-width="2"/>
+        <rect x="-345" y="-19" width="144" height="38" rx="19" fill="#ffae61" fill-opacity=".13"/>
+        <path d="M-326 -6V6M-320 -6V6" stroke="#ffbc80" stroke-width="3.5" stroke-linecap="round"/>
+        <text x="-303" y="8">Abstain</text>
+        <text x="-181" y="8" font-family="Consolas, monospace" font-size="25">3.788</text>
+      </g>
+      <g class="clean" fill="#86f5d6">
+        <path d="M-90 0H0" stroke="#86f5d6" stroke-width="2" stroke-dasharray="4 5"/>
+        <circle r="7" stroke="#122d3c" stroke-width="2"/>
+        <rect x="-345" y="-19" width="144" height="38" rx="19" fill="url(#shade)"/>
+        <path d="M-331 0l6 6 11 -13" stroke="#86f5d6" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <text x="-303" y="8">Accept</text>
+        <text x="-181" y="8" font-family="Consolas, monospace" font-size="25">2.788</text>
+      </g>
+      <circle class="reading" r="18" fill="#77f4cd" fill-opacity=".21"/>
+      <circle class="reading" r="8" fill="#77f4cd" stroke="#f6fbff" stroke-width="2.5"/>
     </g>
   </g>
 </svg>
